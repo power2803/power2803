@@ -38,7 +38,7 @@ Type a ticker and see if r/wallstreetbets is bullish or bearish on it, next to l
 
 ### [Wait, look](https://wait-look.vercel.app)
 
-119 of my own photos as paper prints you can flip through, sorted into piles by colour. The prints bend and cast shadows, and the sky behind them moves.
+My own photos as paper prints, sorted into piles by colour. You can throw them around, each pile has its own sky, and you can turn on soft sounds.
 
 **[Look around](https://wait-look.vercel.app)**
 
